@@ -31,12 +31,19 @@ data/processed/
 *.pt
 *.pth
 *.ckpt
+*.safetensors
+*.onnx
 
 # Experiment outputs
 runs/
 outputs/
 logs/
 checkpoints/
+artifacts/
+wandb/
+mlruns/
+lightning_logs/
+events.out.tfevents.*
 experiments/*/outputs/
 
 # OS / editor
